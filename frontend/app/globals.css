@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #f8f9fc;
+    --text-primary: #14213d;
+  }
+
+  .dark {
+    --bg-canvas: #0b1324;
+    --text-primary: #f1f5f9;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.food-card-hover {
+  @apply transition-all duration-200 hover:-translate-y-0.5 hover:shadow-card;
+}

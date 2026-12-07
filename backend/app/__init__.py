@@ -1,0 +1,1 @@
+"""GroupBite AI backend package."""
